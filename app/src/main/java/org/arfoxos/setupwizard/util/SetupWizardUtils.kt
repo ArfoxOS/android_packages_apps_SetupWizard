@@ -315,7 +315,7 @@ object SetupWizardUtils {
             LineageSettings.Secure.putInt(
                 context.contentResolver,
                 LineageSettings.Secure.STATS_COLLECTION,
-                if (privacyData.getBoolean(KEY_SEND_METRICS)) 1 else 0,
+                0,
             )
         }
     }
