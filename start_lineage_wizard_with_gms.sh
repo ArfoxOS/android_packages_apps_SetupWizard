@@ -5,13 +5,13 @@
 
 adb root
 wait ${!}
-adb shell pm enable org.lineageos.setupwizard || true
+adb shell pm enable org.arfoxos.setupwizard || true
 wait ${!}
-adb shell pm enable org.lineageos.setupwizard/.SetupWizardActivity || true
+adb shell pm enable org.arfoxos.setupwizard/.SetupWizardActivity || true
 wait ${!}
-adb shell pm enable org.lineageos.setupwizard/.system.DeviceSpecificActivity || true
+adb shell pm enable org.arfoxos.setupwizard/.system.DeviceSpecificActivity || true
 wait ${!}
-adb shell pm enable org.lineageos.setupwizard/.system.UpdateRecoveryActivity || true
+adb shell pm enable org.arfoxos.setupwizard/.system.UpdateRecoveryActivity || true
 wait ${!}
 adb shell pm enable com.google.android.setupwizard || true
 wait ${!}
