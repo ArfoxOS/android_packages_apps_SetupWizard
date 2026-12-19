@@ -115,4 +115,36 @@
     <string name="swipe_up_to_go_home">Swipe up to go home</string>
     <string name="tap_home_to_go_home">Tap the center nav icon to go home</string>
     <string name="press_center_to_go_home">Press the center button to go home</string>
+
+    <!-- Google Apps -->
+    <string name="gapps_title">Google Apps</string>
+    <string name="gapps_choice_skip_title">Don\'t install Google Apps</string>
+    <string name="gapps_choice_skip_summary">Continue without Google services</string>
+    <string name="gapps_choice_minimal_title">Google Apps Minimal</string>
+    <string name="gapps_choice_minimal_summary">Core Google services &amp; Play Store</string>
+    <string name="gapps_choice_full_title">Google Apps Full</string>
+    <string name="gapps_choice_full_summary">Play Store &amp; Google apps (Phone, Messages, Contacts, Clock, Calendar, Chrome)</string>
+    <string name="gapps_choice_microg_title">microG</string>
+    <string name="gapps_choice_microg_summary">Open-source Google services replacement</string>
+    <string name="gapps_choice_install_prompt">Tap to check latest release</string>
+    <string name="gapps_checking">Checking latest release…</string>
+    <string name="gapps_ready_info">Release %1$s • %2$s</string>
+    <string name="gapps_offline">Connect to Wi-Fi or mobile data to download Google Apps.</string>
+    <string name="gapps_error">Unable to fetch or install Google Apps.</string>
+    <string name="gapps_error_detail">Failed: %1$s</string>
+    <string name="gapps_wipe_notice">Installing will reboot to recovery, flash the package, and restart setup.</string>
+    <string name="gapps_install">Install</string>
+    <string name="gapps_retry">Retry</string>
+    <string name="gapps_downloading_title">Downloading Google Apps…</string>
+    <string name="gapps_verifying_title">Verifying package…</string>
+    <string name="gapps_verifying_status">Checking SHA-256 checksum…</string>
+    <string name="gapps_preparing_title">Preparing installation…</string>
+    <string name="gapps_preparing_status">Rebooting to recovery…</string>
+    <string name="gapps_installing_title">Installing microG…</string>
+    <string name="gapps_installing_status">Installing packages…</string>
+    <string name="gapps_percent">%1$d%%</string>
+    <string name="gapps_confirm_title">Install Google Apps?</string>
+    <string name="gapps_confirm_message">This will download %1$s (%2$s), reboot to recovery, and install Google Apps.</string>
+    <string name="gapps_confirm_microg_message">This will download %1$s (%2$s) and install microG directly without rebooting.</string>
+    <string name="gapps_confirm_positive">Install &amp; reboot</string>
 </resources>

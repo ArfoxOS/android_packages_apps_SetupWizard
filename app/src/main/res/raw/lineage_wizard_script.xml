@@ -31,6 +31,12 @@
     <WizardAction
         id="network_setup"
         wizard:uri="intent:#Intent;action=org.arfoxos.setupwizard.LINEAGE_NETWORK_SETUP;end">
+        <result wizard:action="gapps_install" />
+    </WizardAction>
+
+    <WizardAction
+        id="gapps_install"
+        wizard:uri="intent:#Intent;action=org.arfoxos.setupwizard.GAPPS_INSTALL;end">
         <result wizard:action="sim_missing" />
     </WizardAction>
 
