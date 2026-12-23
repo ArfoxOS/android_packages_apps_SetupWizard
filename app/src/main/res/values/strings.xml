@@ -144,7 +144,7 @@
     <string name="gapps_installing_status">Installing packages…</string>
     <string name="gapps_percent">%1$d%%</string>
     <string name="gapps_confirm_title">Install Google Apps?</string>
-    <string name="gapps_confirm_message">This will download %1$s (%2$s), reboot to recovery, and install Google Apps.</string>
+    <string name="gapps_confirm_message">This will download %1$s (%2$s), reboot to recovery, and install Google Apps.\n\nAutomatic installation requires ArfoxOS Recovery. If you use TWRP or OrangeFox, flash /data/ota_package/gapps.zip manually if it does not start automatically.</string>
     <string name="gapps_confirm_microg_message">This will download %1$s (%2$s) and install microG directly without rebooting.</string>
     <string name="gapps_confirm_positive">Install &amp; reboot</string>
 </resources>
