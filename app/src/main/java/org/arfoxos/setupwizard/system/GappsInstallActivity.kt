@@ -444,6 +444,9 @@ class GappsInstallActivity : BaseSetupWizardActivity() {
                         append("--install_text=Installing Google Apps...\n")
                         append("--locale=").append(Locale.getDefault().toLanguageTag()).append('\n')
                     }
+                    if (!rs.setupBcb(command)) {
+                        throw IOException("Failed to prepare recovery command")
+                    }
                     rs.rebootRecoveryWithCommand(command)
                 } catch (e: Exception) {
                     cleanupTempFiles()
